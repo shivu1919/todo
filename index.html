@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gotu&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+</head>
+
+<body>
+
+    <span id="date"></span>
+    <hr>
+    <br>
+    <marquee>Write your to-do and be productive.</marquee>
+
+
+    <br><br>
+
+    <center>
+        <input 
+        type="text"
+        placeholder="enter your task here..."
+        >
+
+        <br><br>
+
+        <button onclick="addTask()">Add Task</button>
+    </center>
+
+
+
+    <div id="container"></div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

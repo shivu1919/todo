@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+
+#date{
+    padding: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Gotu";
+}
+
+marquee{
+    font-size: 18px;
+    font-family: "Gotu";
+    text-decoration: underline;
+}
+
+input{
+    height: 39px;
+    width: 300px;
+    border: 1px solid white;
+    outline: 2px solid red;
+    border-radius: 16px;
+    font-size: 19px;
+    padding-left: 10px;
+}
+
+
+button{
+    height: 38px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    width: 90px;
+    cursor: pointer;
+}
+
+#container{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Gotu";
+    padding-top: 30px;
+    row-gap:6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.task{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 20px;
+}
+
+.task>img{
+    cursor: pointer;
+    width: 40px;
+}
+
+
+
